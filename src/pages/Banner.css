@@ -1,0 +1,115 @@
+.coffee-culture {
+    padding: 2rem; /* Moderate padding */
+    background-color: #f4f4f4;
+    font-weight: bold;
+    color: #233662; /* Deep green */
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem; /* Moderate spacing */
+  }
+  
+  .header h2 {
+    font-size: 2rem;
+    margin: 0;
+  }
+  
+  .header .discover-more {
+    font-size: 1rem;
+    color: #244d3f;
+    text-decoration: underline;
+    font-weight: bold;
+  }
+  
+  .content {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-height: 400px; /* Increased height */
+  }
+  
+  .background-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image fits neatly */
+    filter: brightness(70%);
+  }
+  
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    color: white;
+    padding: 2rem; /* Moderate padding */
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  }
+  
+  .badge {
+    background: #151760;
+    color: #fff;
+    font-size: 0.85rem;
+    padding: 0.4rem 0.8rem;
+    border-radius: 12px;
+    margin-bottom: 0.8rem; /* Moderate margin */
+    text-transform: uppercase;
+  }
+  
+  .overlay h3 {
+    font-size: 1.8rem; /* Slightly larger font size */
+    margin: 0 0 0.8rem 0;
+  }
+  
+  .overlay p {
+    font-size: 1rem; /* Moderate text size */
+    margin-bottom: 1.2rem; /* Moderate spacing */
+  }
+  
+  .learn-more {
+    background: #fff;
+    color: #111c56;
+    border: none;
+    padding: 0.6rem 1.2rem; /* Larger button */
+    border-radius: 24px;
+    font-size: 1rem; /* Slightly larger font size */
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: background 0.3s;
+  }
+  
+  .learn-more:hover {
+    background: #f0f0f0;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .header h2 {
+      font-size: 1.6rem;
+    }
+  
+    .overlay h3 {
+      font-size: 1.4rem;
+    }
+  
+    .overlay p {
+      font-size: 0.9rem;
+    }
+  
+    .learn-more {
+      font-size: 0.9rem;
+      padding: 0.5rem 1rem;
+    }
+  }
+ .discover-more {
+  color: #111c56;
+ }
+  

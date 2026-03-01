@@ -1,0 +1,30 @@
+.list-container {
+    max-width: 900px;
+    margin: 40px auto;
+  }
+  
+  .list-card {
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+  }
+  
+  .list-title {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .text-center {
+    text-align: center;
+  }
+  
+  .empty-text {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: gray;
+  }
+  

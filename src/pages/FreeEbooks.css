@@ -1,0 +1,72 @@
+.free-ebooks {
+    max-width: 1200px;
+    margin: 80px;
+    padding: 20px;
+  }
+  
+  .free-ebooks h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #233662;
+    margin-bottom: 20px;
+  }
+  
+  .free-ebooks h2 span {
+    color: rgb(42, 91, 42);
+    font-size: small;
+    cursor: pointer;
+  }
+  
+  .ebook-list {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+  
+  .ebook-item {
+    flex: 0 0 auto;
+    width: 160px;
+    text-align: center;
+  }
+  
+  .ebook-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+  
+  .ebook-item h3 {
+    font-size: 14px;
+    margin: 10px 0 5px;
+    color: #333;
+  }
+  
+  .ebook-item .author {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 5px;
+  }
+  
+  .ebook-item .price {
+    font-size: 14px;
+  }
+  
+  .ebook-item .current-price {
+    color: red;
+    font-weight: bold;
+  }
+  
+  .ebook-item .original-price {
+    text-decoration: line-through;
+    color: gray;
+    font-size: 12px;
+    margin-left: 5px;
+  }
+  
+  
+  
+  
+  
